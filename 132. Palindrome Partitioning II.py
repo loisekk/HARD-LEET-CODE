@@ -8,19 +8,15 @@ class Solution(object):
          return sub == sub[::-1]
     
         n = len(s)
-        dp = [0] * n
-        
+        dp = [0] * n      
         for i in range(n):
-            minCuts = i
-            
+            minCuts = i         
             for j in range(i + 1):
                 if isPalindrome(s[j:i+1]):
                     if j == 0:
                         minCuts = 0
                     else:
-                        minCuts = min(minCuts, dp[j-1] + 1)
-            
+                        minCuts = min(minCuts, dp[j-1] + 1)        
             dp[i] = minCuts
-        
         return dp[-1]
         
