@@ -12,7 +12,7 @@ class Solution(object):
                 elif c == ')': count -= 1
                 if count < 0: return False
             return count == 0
-
+            
         q = deque([s])
         seen = {s}
         res = []
@@ -27,7 +27,6 @@ class Solution(object):
 
             if found:
                 continue
-
             for i in range(len(cur)):
                 if cur[i] in '()':
                     nxt = cur[:i] + cur[i+1:]
