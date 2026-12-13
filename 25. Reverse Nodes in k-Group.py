@@ -5,11 +5,6 @@
 #         self.next = next
 class Solution(object):
     def reverseKGroup(self, head, k):
-        """
-        :type head: Optional[ListNode]
-        :type k: int
-        :rtype: Optional[ListNode]
-        """
         dum = ListNode(0)
         dum.next = head
         prev = dum
@@ -21,7 +16,6 @@ class Solution(object):
                     return dum.next
             curr = prev.next
             nxt = node.next
-
             p_node = nxt
             while curr != nxt:
                     temp =curr.next
