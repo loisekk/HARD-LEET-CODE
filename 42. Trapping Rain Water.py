@@ -9,7 +9,6 @@ class Solution(object):
         # max_val = max(height)
         # max_indexes = []
         # result = []
-    
         # def layer_search(height , count_block)
         #     for i in range(len(height) - len(height)):
 
@@ -118,7 +117,6 @@ class Solution(object):
 
         left_max = 0
         right_max = 0
-
         water = 0
         while left < right:
             if height[left] < height[right]:
