@@ -14,7 +14,6 @@ class Solution(object):
         prefix = [0]
         for num in nums:
             prefix.append(prefix[-1] + num)
-
         def merge_sort(lo , hi):
             if hi - lo<= 1:
                 return 0
