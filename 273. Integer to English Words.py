@@ -7,6 +7,7 @@ class Solution(object):
         if num == 0:
             return "Zero"
 
+        
         below_20 = ["", "One", "Two", "Three", "Four", "Five", "Six", 
                     "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", 
                     "Thirteen", "Fourteen", "Fifteen", "Sixteen", 
