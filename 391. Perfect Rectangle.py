@@ -22,6 +22,7 @@ class Solution(object):
                     corners.remove(corner)
                 else:
                     corners.add(corner)
+                    
         expected = {
             (min_x, min_y),(min_x, max_y),
             (max_x, min_y),(max_x, max_y)
