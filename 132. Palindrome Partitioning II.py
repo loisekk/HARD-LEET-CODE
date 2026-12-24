@@ -19,4 +19,3 @@ class Solution(object):
                         minCuts = min(minCuts, dp[j-1] + 1)        
             dp[i] = minCuts
         return dp[-1]
-        
