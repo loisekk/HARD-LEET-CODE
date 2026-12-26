@@ -104,7 +104,7 @@ Phase 3 — Hard DSA Topics
 - Drawing the problem visually almost always reveals the approach
 - The first accepted solution is never the final solution — always revisit for optimization
 
----
+-------
 
 ## 🗂 How to Use This Repo
 
@@ -118,7 +118,7 @@ cd solutions/
 
 # Run any solution
 python problem_name.py
-```
+```'''''
 
 Each solution file follows this structure:
 
