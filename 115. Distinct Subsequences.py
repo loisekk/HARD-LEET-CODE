@@ -1,10 +1,10 @@
 class Solution(object):
     def numDistinct(self, s, t):
-        """
+        """"""
         :type s: str
         :type t: str
         :rtype: int
-        """    
+        """"""    
         n = len(t)
         o = [0]*(n+1)
         o[0] = 1
