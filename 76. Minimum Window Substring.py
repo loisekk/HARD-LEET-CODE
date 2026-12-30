@@ -14,7 +14,6 @@ class Solution(object):
         res_len = float("inf")
         left = 0
 
-        
         for right in range(len(s)):
             char = s[right]
             window[char] = window.get(char, 0) + 1
